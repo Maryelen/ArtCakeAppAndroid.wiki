@@ -8,7 +8,7 @@ Requisitos:
 * Usar ListView ou RecyclerView;
 * Pesquisar e utilizar algum recurso mais avançado não visto nos exemplos de aula.
 
-Foi criado um app para solicitação de orçamento para uma confeiteira.
+Foi criado um app para solicitação de orçamento para a confeiteira.
 No app temos a opção de: ver a galeria de fotos dos bolos, a história da confeiteira e a opção de solicitar orçamento, onde é prenchido data do evento, quantidade de pessoas, o(s) sabor(es) escolhido(s) para o bolo, tipo de retirada e tema.
 
 Alunos: Maryelen Westarb, Oliver Peters
